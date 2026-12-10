@@ -10,8 +10,8 @@
     <button (click)="search()">Hae</button>
 
     <div *ngIf="lyricsData$ | async as lyrics" class="content">
-        <h2>{{ lyrics[0].trackName }}</h2>
-        <h3>{{ lyrics[0].artistName }}</h3>
+        <h2>Biisi: {{ lyrics[0].trackName }}</h2>
+        <h3>Artisti: {{ lyrics[0].artistName }}</h3>
         <pre>{{ lyrics[0].plainLyrics }}</pre>
     </div>
 </div>
