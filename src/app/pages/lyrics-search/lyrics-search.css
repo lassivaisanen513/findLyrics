@@ -17,3 +17,7 @@ input {
 button {
     padding: 10px;
 }
+
+.content {
+    margin: 50px;
+}

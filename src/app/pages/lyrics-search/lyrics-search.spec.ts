@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { LyricsSearch } from './lyrics-search';
+import { LyricsSearchComponent } from './lyrics-search';
 
 describe('LyricsSearch', () => {
-  let component: LyricsSearch;
-  let fixture: ComponentFixture<LyricsSearch>;
+  let component: LyricsSearchComponent;
+  let fixture: ComponentFixture<LyricsSearchComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [LyricsSearch],
+      imports: [LyricsSearchComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(LyricsSearch);
+    fixture = TestBed.createComponent(LyricsSearchComponent);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

@@ -25,10 +25,13 @@ export class LyricsSearchComponent {
     if (!this.song) {
       this.errorMessage = 'Ei hakutulosta';
       return;
+
     }
+
 
     this.errorMessage = '';
     this.lyricsData$ = this.lyricsService.searchLyrics(this.song);
+
   }
 }
 
