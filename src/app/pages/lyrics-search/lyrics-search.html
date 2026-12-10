@@ -1,0 +1,17 @@
+<div class="container">
+
+    <h1>Lyrics finder</h1>
+
+    <input type="text" [(ngModel)]="song" placeholder="Hae kappaletta tai artistia">
+    <p *ngIf="errorMessage" class="error-message">
+        {{ errorMessage }}
+    </p>
+
+    <button (click)="search()">Hae</button>
+
+    <div *ngIf="lyricsData$ | async as lyrics">
+        <h2>Biisi: {{ lyrics[0].trackName }}</h2>
+        <h3>Artisti: {{ lyrics[0].artistName }}</h3>
+        <pre>{{ lyrics[0].plainLyrics }}</pre>
+    </div>
+</div>
