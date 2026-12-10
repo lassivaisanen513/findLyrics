@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing';
-import { LyricsService } from './lyrics';
+import { LyricsService } from './lyrics-service';
 
 describe('Lyrics', () => {
   let service: LyricsService;
