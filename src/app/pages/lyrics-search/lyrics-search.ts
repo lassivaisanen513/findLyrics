@@ -22,16 +22,14 @@ export class LyricsSearchComponent {
   lyricsData$ = this.lyricsService.searchLyrics(this.song);
 
   search() {
-    if (!this.song) {
-      this.errorMessage = 'Ei hakutulosta';
-      return;
-
-    }
-
 
     this.errorMessage = '';
     this.lyricsData$ = this.lyricsService.searchLyrics(this.song);
 
+    if (!this.song) {
+      this.errorMessage = 'Ei hakutulosta';
+      return;
+    }
   }
 }
 
