@@ -4,5 +4,6 @@ Data ja API haettu lrclib.net sivustolta.
 
 Sovellus toteutettu angularin ohjelmistokehyksellä.
 
-<img width="414" height="471" alt="image" src="https://github.com/user-attachments/assets/a687775a-961b-404d-a1ec-cdca60c7f291" />
+<img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/f6171900-1413-4b70-8233-82ef41eb5ec0" />
+
 
