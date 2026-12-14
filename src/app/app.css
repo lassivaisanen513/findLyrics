@@ -1,6 +1,5 @@
 .main {
     min-height: 100vh;
     box-sizing: border-box;
-    background-color: antiquewhite;
-    padding-bottom: 2%;
+    background: linear-gradient(#681515 50%);
 }

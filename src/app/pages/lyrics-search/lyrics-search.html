@@ -1,15 +1,22 @@
-<div class="container">
+<main class="container">
+    <h1>Find lyrics</h1>
+    <br>
 
-    <h1>Lyrics finder</h1>
-
-    <input type="text" [(ngModel)]="song" placeholder="Kirjoita artisti ja kappale" (keyup.enter)="search()">
-    <button (click)="search()">Hae</button>
-    <p *ngIf="errorMessage" class="error-message">{{ errorMessage }}</p>
-
-    <div *ngIf="lyricsData$ | async as lyrics" class="content">
-        <h2>Biisi: {{ lyrics[0].trackName }}</h2>
-        <h3>Artisti: {{ lyrics[0].artistName }}</h3>
-        <pre>{{ lyrics[0].plainLyrics }}</pre>
-
+    <div class="search">
+        <input type="text" [(ngModel)]="song" placeholder="Type artist and song" (keyup.enter)="search()" />
+        <button (click)="search()">Search</button>
     </div>
-</div>
+
+    @if (errorMessage) {
+    <p class="error-message">{{ errorMessage }}</p>
+    }
+
+    @if (lyricsData$ | async; as results) {
+    <section class="result">
+        <h2>{{ results[0].trackName }}</h2>
+        <br>
+        <h3>{{ results[0].artistName }}</h3>
+        <div class="lyrics">{{ results[0].plainLyrics }}</div>
+    </section>
+    }
+</main>

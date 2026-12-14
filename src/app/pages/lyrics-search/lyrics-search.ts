@@ -16,6 +16,8 @@ export class LyricsSearchComponent {
 
   lyricsService = inject(LyricsService);
 
+
+
   song: string = '';
   errorMessage: string = '';
 
@@ -27,8 +29,10 @@ export class LyricsSearchComponent {
     this.lyricsData$ = this.lyricsService.searchLyrics(this.song);
 
     if (!this.song) {
-      this.errorMessage = 'Ei hakutulosta';
+      this.errorMessage = 'Please type artist and song';
       return;
+
+
     }
   }
 }
