@@ -8,7 +8,8 @@ A simple web application that allows you to access find for various songs. It is
 
 The application is built using the Angular framework.
 
-<img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/7dbd3ae2-9022-46d0-9092-d50ee2307121" />
+<img width="600" height="550" alt="image" src="https://github.com/user-attachments/assets/f92a56bb-7742-4ab0-94bc-da15c14866c3" />
+
 
 
 
