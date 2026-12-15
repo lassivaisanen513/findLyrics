@@ -4,6 +4,12 @@ Data ja API haettu lrclib.net sivustolta.
 
 Sovellus toteutettu angularin ohjelmistokehyksellä.
 
-<img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/f6171900-1413-4b70-8233-82ef41eb5ec0" />
+A simple web application that allows you to access find for various songs. It is particularly useful when the music is on the heavier side and features growling vocals etc. Data and API found from lrclib.net.
+
+The application is built using the Angular framework.
+
+<img width="600" height="550" alt="image" src="https://github.com/user-attachments/assets/f92a56bb-7742-4ab0-94bc-da15c14866c3" />
+
+
 
 
