@@ -46,6 +46,7 @@ input {
     outline: none;
     transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
     text-align: center;
+    font-size: x-large;
 }
 
 input::placeholder {
